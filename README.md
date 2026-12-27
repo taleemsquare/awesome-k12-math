@@ -97,6 +97,7 @@ Found a dead link or have a suggestion? Read the [contribution guidelines](contr
 - [PBS Kids Math Games](https://pbskids.org/games/math/) - Free math games featuring PBS characters.
 - [Purplemath](https://www.purplemath.com/) - Free algebra lessons with worked examples.
 - [Topmarks Maths](https://www.topmarks.co.uk/maths-games/5-7-years) - Curated free maths games by age.
+- [Twin Beacons](https://lz020316.github.io/sundial-strait/beacons/) - Three puzzles about least common multiples using flashing lights, with English and Indonesian captions.
 
 ## Printable worksheet sources
 
