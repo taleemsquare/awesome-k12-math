@@ -87,6 +87,7 @@ Found a dead link or have a suggestion? Read the [contribution guidelines](contr
 - [Didax Virtual Manipulatives](https://www.didax.com/math/virtual-manipulatives.html) - Free virtual math manipulatives from the Didax library.
 - [Khan Academy](https://www.khanacademy.org/math) - Free nonprofit math practice, videos and mastery tracking from early math to calculus.
 - [Khan Academy Kids](https://learn.khanacademy.org/khan-academy-kids/) - Free early learning app covering math and reading for ages 2-8.
+- [Learning at Home](https://learningathome.com.au/) - Free lessons for Foundation to Year 4 that follow the Australian Curriculum, with practice on screen for most maths lessons.
 - [Math is Fun](https://www.mathsisfun.com/) - Plain-language explanations, calculators and puzzles for students.
 - [Math Learning Center Apps](https://www.mathlearningcenter.org/resources/apps) - Free virtual manipulatives such as number pieces and fractions.
 - [Math Playground](https://www.mathplayground.com/) - Free math games and puzzles for elementary students.
